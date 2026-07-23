@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Foothill-Policies-1"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../../Desktop/login-backend"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "NEW-INTEGRATED-main-main"
+	}
+}
