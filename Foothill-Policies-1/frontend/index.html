@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FHDA Policy Tracker</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <title>Polysees — Policy Tracker</title>
+    <link rel="icon" href="assets/fhda-symbol-logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,8 +13,8 @@
         <!-- Sidebar -->
         <aside class="sidebar" id="sidebar">
             <div class="sidebar-head">
-                <span class="sidebar-logo">FHDA</span>
-                <span class="sidebar-title">Policy Tracker</span>
+                <a href="/login" class="brand"><img src="assets/fhda-symbol-logo.jpg" alt="FHDA" style="height:28px;width:auto;border-radius:4px;"></a>
+                <span class="sidebar-title">Polysees</span>
             </div>
             <div class="sidebar-label">Chapters</div>
             <nav class="sidebar-nav" id="chapter-nav">
@@ -80,7 +81,6 @@
             <nav class="tabs" id="filter-nav">
                 <button class="tab active" data-filter="all">All <span id="count-all">0</span></button>
                 <button class="tab" data-filter="legally-required">Legally Required <span id="count-legally-required">0</span></button>
-                <button class="tab" data-filter="legally-revised">Legally Revised <span id="count-legally-revised">0</span></button>
                 <button class="tab" data-filter="legally-recommended">Legally Recommended <span id="count-legally-recommended">0</span></button>
                 <button class="tab" data-filter="optional">Optional <span id="count-optional">0</span></button>
             </nav>
@@ -94,8 +94,6 @@
                             <th>Type</th>
                             <th>Category</th>
                             <th>Timeline</th>
-                            <th>Updated</th>
-                            <th>Due Date</th>
                             <th></th>
                         </tr>
                     </thead>

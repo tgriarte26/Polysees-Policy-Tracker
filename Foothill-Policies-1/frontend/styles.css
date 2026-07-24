@@ -1,39 +1,54 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
 :root{
-    --bg:#0a0a0b;
-    --card:#141416;
-    --border:#2a2a30;
-    --text:#e4e4e7;
-    --dim:#71717a;
-    --accent:#a78bfa;
-    --accent-bg:rgba(167,139,250,0.08);
-    --green:#4ade80;
-    --blue:#60a5fa;
-    --yellow:#fbbf24;
-    --red:#f87171;
-    --radius:8px;
+    --bg:#faf9f8;
+    --card:#ffffff;
+    --border:#d4d0cd;
+    --text:#18181b;
+    --dim:#6b6b70;
+    --accent:#A6192E;
+    --accent-bg:rgba(166,25,46,0.06);
+    --green:#16a34a;
+    --blue:#2563eb;
+    --yellow:#FFC600;
+    --red:#A6192E;
+    --radius:0px;
     --sidebar-w:240px;
-    --border-accent:rgba(255,255,255,0.08);
+    --border-accent:rgba(0,0,0,0.1);
 }
 
 [data-theme="light"]{
-    --bg:#fafafa;
+    --bg:#faf9f8;
     --card:#ffffff;
-    --border:#e4e4e7;
+    --border:#d4d0cd;
     --text:#18181b;
-    --dim:#71717a;
-    --accent:#7c3aed;
-    --accent-bg:rgba(124,58,237,0.06);
+    --dim:#6b6b70;
+    --accent:#A6192E;
+    --accent-bg:rgba(166,25,46,0.06);
     --green:#16a34a;
     --blue:#2563eb;
-    --yellow:#ca8a04;
-    --red:#dc2626;
-    --border-accent:rgba(0,0,0,0.06);
+    --yellow:#FFC600;
+    --red:#A6192E;
+    --border-accent:rgba(0,0,0,0.1);
+}
+
+[data-theme="dark"]{
+    --bg:#121517;
+    --card:#1c1f23;
+    --border:#3a3f45;
+    --text:#f0f0f2;
+    --dim:#a1a1a8;
+    --accent:#E89E9D;
+    --accent-bg:rgba(232,158,157,0.1);
+    --green:#4ade80;
+    --blue:#7bb8fa;
+    --yellow:#fbbf24;
+    --red:#f87171;
+    --border-accent:rgba(255,255,255,0.1);
 }
 
 body{
-    font-family:'Inter',system-ui,sans-serif;
+    font-family:'Open Sans',Arial,sans-serif;
     background:var(--bg);
     color:var(--text);
     line-height:1.5;
@@ -87,6 +102,7 @@ body{
 .sidebar-title{
     font-size:.85rem;
     font-weight:700;
+    color:var(--accent);
 }
 
 .sidebar-label{
@@ -464,11 +480,11 @@ tbody tr:last-child td{border-bottom:none}
     font-family:inherit;
     font-size:.7rem;
     cursor:pointer;
-    color-scheme:dark;
+    color-scheme:light;
 }
 .due-input:focus{outline:none;border-color:var(--accent)}
 
-[data-theme="light"] .due-input{color-scheme:light}
+[data-theme="dark"] .due-input{color-scheme:dark}
 
 .empty{text-align:center;padding:3rem;color:var(--dim);font-size:.9rem}
 

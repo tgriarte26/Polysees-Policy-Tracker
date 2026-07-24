@@ -38,7 +38,6 @@ var sProg=document.getElementById('stat-progress');
 var sDone=document.getElementById('stat-completed');
 var cAll=document.getElementById('count-all');
 var cReq=document.getElementById('count-legally-required');
-var cRev=document.getElementById('count-legally-revised');
 var cRec=document.getElementById('count-legally-recommended');
 var cOpt=document.getElementById('count-optional');
 
@@ -390,7 +389,6 @@ function render(){
     sDone.textContent=docs.filter(function(d){return d.status==='completed';}).length;
     cAll.textContent=docs.length;
     cReq.textContent=docs.filter(function(d){return d.category==='legally-required';}).length;
-    cRev.textContent=docs.filter(function(d){return d.category==='legally-revised';}).length;
     cRec.textContent=docs.filter(function(d){return d.category==='legally-recommended';}).length;
     cOpt.textContent=docs.filter(function(d){return d.category==='optional';}).length;
 
@@ -413,16 +411,13 @@ function render(){
             '<td><span class="cell-type '+tc+'">'+tl2+'</span></td>'+
             '<td><select class="cat-sel '+catClass+'" data-id="'+d.id+'">'+
             '<option value="legally-required"'+(d.category==='legally-required'?' selected':'')+'>Legally Required</option>'+
-            '<option value="legally-revised"'+(d.category==='legally-revised'?' selected':'')+'>Legally Revised</option>'+
             '<option value="legally-recommended"'+(d.category==='legally-recommended'?' selected':'')+'>Legally Recommended</option>'+
             '<option value="optional"'+(d.category==='optional'?' selected':'')+'>Optional</option>'+
             '</select></td>'+
             '<td>'+tlBtn+'</td>'+
-            '<td><span class="cell-date">'+upd+'</span></td>'+
-            '<td><input type="date" class="due-input" data-id="'+d.id+'" value="'+(d.dueDate||'')+'"></td>'+
             '<td>'+(hasPolicyContent(d.number)?'<button class="edit-policy-btn" data-action="edit-policy" data-id="'+d.id+'" title="Edit & Download">&#9998;</button>':'')+'</td></tr>';
         h+='<tr class="expand-row" id="expand-row-'+d.id+'" style="display:none;">'+
-            '<td colspan="8">'+
+            '<td colspan="6">'+
             '<div class="expand-content">'+
             '<div class="expand-section">'+
             '<h4 class="expand-section-title">Current Policy (Boardable)</h4>'+
